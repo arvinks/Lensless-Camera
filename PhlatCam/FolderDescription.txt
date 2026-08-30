@@ -1,1 +1,3 @@
-
+The files in this folder were originally created by Professor Vivek Boominathan. None of these files are my own creation, I have just translated them from Matlab to Python.
+To view the original work go to: https://github.com/vboomi/PhlatCam
+The files needed to run this code are also available there. 
