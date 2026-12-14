@@ -20,5 +20,5 @@ Contains
 - realismSimFunctions: image quantization noise, a simplistic noise model, an in-depth noise model, a reflections function, and a function for getting noise metrics
 - Model: contains the design model for the dual phase mask system. Primarily helps with designing the mask size based on system specifications
 - DualMaskProp: Allows for approximating a dual phase mask system propagation. It breaks an image up into a grid and propagates each one with a localized system PSF. The larger the grid metric is, the closer it is to a realistic simulation, but it also takes considerably more time and memory.
-- 
+- dualMaskSpacing: tests the input power to power reaching the sensor based on different mask spacings. 
   
